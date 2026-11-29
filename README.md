@@ -5,6 +5,7 @@ A personal collection of reusable ways to work on major mathematical problems ac
 ## Methods
 
 - [Measure the same object two ways](methods/measure-the-same-object-two-ways.md): Encode a hard estimate in a mathematical object, bound the object independently, and check whether the gain survives normalization and losses.
+- [Budget each repetition](methods/budget-each-repetition.md): Track marginal gain and accumulating cost before choosing how far to repeat a construction.
 
 ## How to use this toolbox
 
