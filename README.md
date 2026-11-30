@@ -6,6 +6,7 @@ A personal collection of reusable ways to work on major mathematical problems ac
 
 - [Measure the same object two ways](methods/measure-the-same-object-two-ways.md): Encode a hard estimate in a mathematical object, bound the object independently, and check whether the gain survives normalization and losses.
 - [Budget each repetition](methods/budget-each-repetition.md): Track marginal gain and accumulating cost before choosing how far to repeat a construction.
+- [Choose the auxiliary parameter after fixing the target](methods/choose-the-auxiliary-after-the-target.md): Find one choice that jointly avoids interference, then apply the bound with that choice fixed.
 
 ## How to use this toolbox
 
