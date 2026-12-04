@@ -18,4 +18,4 @@ Add a method when it gives a reusable move. Give each entry a trigger, a workflo
 
 ## Research projects
 
-- [P versus NP research](projects/p-vs-np-research/README.md) contains signed 3-SAT proofs, reference solvers, exhaustive checks and an executed notebook.
+- [P versus NP research](https://github.com/christopher-kiser/P_VS_-NP_Research) contains the current signed 3-SAT proofs, solvers, exhaustive checks and executed notebook. The [initial research snapshot](projects/p-vs-np-research/README.md) is also available here.
