@@ -15,3 +15,7 @@ A personal collection of reusable ways to work on major mathematical problems ac
 Before picking an approach, scan the methods for a mechanism that fits the precise obstacle. Start with a small case you can calculate and explain. Record what the case shows, what still needs proof at scale, and the fastest serious test that could rule the approach out.
 
 Add a method when it gives a reusable move. Give each entry a trigger, a workflow, proof obligations, a worked example, failure modes, and source links. Keep conjectures, toy examples, and verified results distinct.
+
+## Research projects
+
+- [P versus NP research](projects/p-vs-np-research/README.md) contains signed 3-SAT proofs, reference solvers, exhaustive checks and an executed notebook.
