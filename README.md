@@ -9,6 +9,7 @@ A personal collection of reusable ways to work on major mathematical problems ac
 - [Choose the auxiliary parameter after fixing the target](methods/choose-the-auxiliary-after-the-target.md): Find one choice that jointly avoids interference, then apply the bound with that choice fixed.
 - [Change the local witness, not the global object](methods/change-the-local-witness-not-the-global-object.md): Let the witness vary by place, but account for the exact correction back to one object before applying a global identity.
 - [Use pairwise overlap to find new directions](methods/use-pairwise-overlap-to-find-new-directions.md): Bound redundancy across candidate blocks, then select blocks that add provable rank.
+- [Price congruence constraints by their elementary divisors](methods/price-congruences-by-elementary-divisors.md): Count the effective prime-power restrictions, not the displayed equations.
 
 ## How to use this toolbox
 
