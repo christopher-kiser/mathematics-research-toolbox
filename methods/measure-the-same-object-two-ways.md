@@ -20,6 +20,10 @@ In the toy calculation in [Rubinstein’s outline, §§6–7 and Appendix A.1](h
 
 The full formal RH argument uses a different, richer object: iterated theta lifts and a Gram determinant. The upper and lower bounds share a main term; controlling the rank, denominators, and accumulated errors lets that main term cancel. This example illustrates the method. It is not a proof of RH or a claim about the exact historical route to the discovery.
 
+## What the measurement can distinguish
+
+Construct two instances with opposite answers and try to make the proposed measurements identical. In a four-vertex graph parity example, two 3-SAT formulas agree on the first three moments of the number of false clauses. One has eight models and the other has zero. The parity of the prescribed vertex sums gives a second exact measurement that distinguishes them. The family scales and shows why each proposed statistic needs a proof that it can detect the target. [Worked SAT example and proof](https://github.com/christopher-kiser/P_VS_-NP_Research/blob/6438c8739f4344f1c3c25ecab681096ac3eb20c4/research/05-moment-obstruction.md)
+
 ## Failure modes
 
 - The two estimates apply to different objects or to different normalizations.
