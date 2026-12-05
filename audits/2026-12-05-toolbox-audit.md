@@ -22,3 +22,20 @@
 ## Reuse rule
 
 When an example depends on a theorem's family, test every hypothesis in executable form where possible. Keep a known invalid example as a required failure. Use failed controls to retire a claim, not quietly change what a passing check means.
+
+## Follow-up: BSD family membership behind the integrated-tail obstruction
+
+The original audit reran the finite certificate. This follow-up checked the separate bridge in [BSD-L008](https://github.com/christopher-kiser/birch-swinnerton-dyer-research/blob/main/lemmas/BSD-L008-prescribed-local-signs.md) against [Tao–Ziegler, Theorem 1.3](https://arxiv.org/pdf/math/0610050#page=3) and [Zywina, Theorem 1.2 and §4](https://arxiv.org/pdf/2502.01957). Fix the finite prime set and its nonzero residue conditions first. CRT gives a reduced residue class modulo D; primes in that class above any fixed cutoff have positive relative density. The three integer polynomials 0, 16D²k², and 25D²k² vanish at zero. The theorem gives a positive shift k and hence n=Dk; all three family primes are in the class. Taking the cutoff arbitrarily high gives unbounded conductor through the three bad primes. This does not prescribe infinitely many signs on one curve.
+
+At the chosen good primes, substituting x=mX yields the fixed cubic multiplied by m³, so the trace changes by the quadratic character of m. In the minimal models, the reduction at 2 is cuspidal (a₂=0); at 3 the node has tangent slopes squaring to the nonsquare m=2 mod 3 (a₃=−1). The local checks support the use of the finite coefficient prefix in [BSD-C004](https://github.com/christopher-kiser/birch-swinnerton-dyer-research/blob/main/counterexamples/BSD-C004-family-integrated-tail-obstruction.md). These checks use the cited rank theorem, not an independent replay of its full 2-descent or Tate algorithm. The signed global integral and analytic rank of this subfamily remain undetermined.
+
+Exact finite controls at n=660: all three prime entries in each row were trial-division tested and reduced to 11 modulo 24. The traces are p+1 minus the direct count of points, including infinity, on y²=x(x²−5Px+4PQ).
+
+| m | P=m+16n² | Q=m+25n² | #E(F₅) | #E(F₁₁) | (a₅,a₁₁) |
+|---:|---:|---:|---:|---:|---:|
+| 1523 | 6971123 | 10891523 | 4 | 16 | (2, -4) |
+| 4139 | 6973739 | 10894139 | 8 | 16 | (-2, -4) |
+| 5939 | 6975539 | 10895939 | 8 | 8 | (-2, 4) |
+| 6203 | 6975803 | 10896203 | 4 | 8 | (2, 4) |
+
+The four examples show local flexibility inside the genuine arithmetic-rank-two family. They do not by themselves establish arbitrary finite local freedom, or serve as verified witnesses for the full 5,000-coefficient condition.
