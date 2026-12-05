@@ -12,6 +12,10 @@ A personal collection of reusable ways to work on major mathematical problems ac
 - [Price congruence constraints by their elementary divisors](methods/price-congruences-by-elementary-divisors.md): Count the effective prime-power restrictions, not the displayed equations.
 - [Use positivity to make a hidden pole detectable](methods/use-positivity-to-detect-a-pole.md): Convert a one-sided bound into a nonnegative transform and check the real-axis pole signs.
 
+- [Break a summary with one common completion](methods/break-a-summary-with-a-common-completion.md): Find two states that look identical to the proposed algorithm but require different answers when given the same continuation.
+- [Project onto the one missing direction](methods/project-onto-the-missing-direction.md): Use an exact scalar test to distinguish a genuinely new contribution from a recombination of known ones.
+- [Prove both bounds on the same family](methods/prove-both-bounds-on-the-same-family.md): Turn evidence about individual examples into a family-wide proof obligation with explicit hypotheses and margins.
+
 ## How to use this toolbox
 
 Before picking an approach, scan the methods for a mechanism that fits the precise obstacle. Start with a small case you can calculate and explain. Record what the case shows, what still needs proof at scale, and the fastest serious test that could rule the approach out.
@@ -21,3 +25,5 @@ Add a method when it gives a reusable move. Give each entry a trigger, a workflo
 ## Research projects
 
 - [P versus NP research](https://github.com/christopher-kiser/P_VS_-NP_Research) contains the current signed 3-SAT proofs, solvers, exhaustive checks and executed notebook. The [initial research snapshot](projects/p-vs-np-research/README.md) is also available here.
+- [Hodge conjecture research](https://github.com/christopher-kiser/hodge-conjecture-research): K3 correspondences and a single missing direction in the working family.
+- [Birch and Swinnerton-Dyer research](https://github.com/christopher-kiser/birch-swinnerton-dyer-research): separate arithmetic and analytic rank certificates and a family-wide nonvanishing target.

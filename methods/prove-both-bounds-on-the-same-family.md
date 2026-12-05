@@ -1,0 +1,21 @@
+# Prove both bounds on the same family
+
+**Use when:** Two routes appear to pin down an unknown, but one proves a lower bound on one class and the other proves an upper bound on a different class, or only on tested cases.
+
+## The move
+
+1. Write an explicit membership predicate for the chosen family. Record the domain, exceptional parameters, assumptions, and exact conclusion of each theorem. Two infinite families need not share even one element.
+2. On that **same** family, specify the missing bound with its quantifiers. If proving a signed quantity (M(t)>0) by approximation, split it as a certified main lower bound minus a certified error upper bound. Track a natural positive scale, including dependence on the family parameter. The difference must be strictly positive at every parameter claimed; it need not be bounded away from zero unscaled.
+3. Test the likely worst regime first, including the points where the normalization or tail estimate is weakest. Fix the hypothesis and stress cases before the run. If the proposed bound fails, save the smallest failure and repair the lemma, not the dataset.
+
+## Worked control
+
+The bounds `main(n) = 1/n` and `error(n) = 1/n^2` give a positive margin at every integer `n ≥ 2`. The raw margin tends to zero, but its value divided by (1/n) is at least (1/2). Requiring a uniform positive raw gap would reject a valid argument. Checking the first few values alone would not prove either gap.
+
+## Apply to BSD
+
+Use the explicit family in [Zywina, Theorem 1.2](https://arxiv.org/pdf/2502.01957): take positive (m,n) such that (m,m+16n^2,m+25n^2) are all primes congruent to 11 modulo 24. The theorem gives arithmetic rank two; the paper computes root number +1 on this family. A first reproducible input is ((m,n)=(11,6)), with primes 11, 587, 911; the resulting model is `y^2 = x^3 - 2935*x^2 + 2139028*x`. Integer substitution checks the two displayed points `(587, 21132)` and `(1296, -4392)` lie on the model; arithmetic rank two here uses the theorem, not this substitution.
+
+Now port just the analytic certificate structure from [BSD-005](https://github.com/christopher-kiser/birch-swinnerton-dyer-research/blob/main/proofs/BSD-005-cm-226-analytic-rank.md). Do not transplant constants or assume a tail sign for the new curves. The practical next test is whether a rigorous bound certifies `L''(E,1) != 0` on the new input using its own conductor, coefficients and tail bound; then seek a proof of a strictly positive normalized margin uniformly in the admissible parameters. Root number +1 controls parity, not nonvanishing. [Naccarato's conditional twist result](https://arxiv.org/abs/2611.21447) allows analytic rank 2 or 4 under GRH, and does not supply that missing bound for Zywina's family.
+
+**Status:** Family membership and point substitutions checked with integers. No analytic certificate computed for this example, no uniform nonvanishing or all-prime Sha result claimed.
