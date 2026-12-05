@@ -10,6 +10,7 @@ A personal collection of reusable ways to work on major mathematical problems ac
 - [Change the local witness, not the global object](methods/change-the-local-witness-not-the-global-object.md): Let the witness vary by place, but account for the exact correction back to one object before applying a global identity.
 - [Use pairwise overlap to find new directions](methods/use-pairwise-overlap-to-find-new-directions.md): Bound redundancy across candidate blocks, then select blocks that add provable rank.
 - [Price congruence constraints by their elementary divisors](methods/price-congruences-by-elementary-divisors.md): Count the effective prime-power restrictions, not the displayed equations.
+- [Use positivity to make a hidden pole detectable](methods/use-positivity-to-detect-a-pole.md): Convert a one-sided bound into a nonnegative transform and check the real-axis pole signs.
 
 ## How to use this toolbox
 
