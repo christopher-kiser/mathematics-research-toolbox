@@ -10,7 +10,7 @@ This project studies deterministic algorithms for 3-SAT and the conditions under
 
 ## Reproduce
 
-Python 3.10 or later is sufficient. Run from the repository root.
+Python 3.10 or later is sufficient. Run from this snapshot's root (`projects/p-vs-np-research/` within the toolbox).
 
 ```sh
 python3 src/affine_sat_solver.py
@@ -19,7 +19,7 @@ python3 src/prefix_sat.py
 python3 src/hybrid_sat.py
 ```
 
-For a signed ordinary clause, a positive integer means a variable and a negative integer its negation. This example solves a formula from the repository root.
+For a signed ordinary clause, a positive integer means a variable and a negative integer its negation. This example solves a formula from this snapshot's root.
 
 ```sh
 PYTHONPATH=src python3 -c 'from hybrid_sat import solve_signed; print(solve_signed(2, [(1, 2), (-1, 2), (1, -2)]))'

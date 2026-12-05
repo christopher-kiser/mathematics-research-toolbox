@@ -18,7 +18,7 @@ An exact link to the target, two compatible bounds on the same nonzero object, a
 
 In the toy calculation in [Rubinstein’s outline, §§6–7 and Appendix A.1](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf), inert-prime divisibility constrains certain lemniscate-sine derivatives. The function’s complex geometry, including its poles and period, gives a second way to estimate size. If a derivative is $A_n$, the squared Gaussian norm of its degree-$n$ Taylor term is $A_n^2/n!$, not $A_n^2$. The factorial changes the valuation accounting, so divisibility by itself does not give the desired bound.
 
-The full formal RH argument uses a different, richer object: iterated theta lifts and a Gram determinant. The upper and lower bounds share a main term; controlling the rank, denominators, and accumulated errors lets that main term cancel. This example illustrates the method. It is not a proof of RH or a claim about the exact historical route to the discovery.
+The reported formal RH argument in the cited outline uses a different, richer object: iterated theta lifts and a Gram determinant. The upper and lower bounds share a main term; controlling the rank, denominators, and accumulated errors lets that main term cancel. This example illustrates the method. It is not a proof of RH or a claim about the exact historical route to the discovery.
 
 ## What the measurement can distinguish
 

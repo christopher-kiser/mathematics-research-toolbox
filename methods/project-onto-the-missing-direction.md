@@ -10,7 +10,7 @@
 
 ## Worked control: the quadratic K3 target
 
-On the rank-12 transcendental space in [Hodge-001](https://github.com/christopher-kiser/hodge-conjecture-research/blob/main/STATUS.md), the candidate Hodge action is (F=aI+bJ), where (J^2=7I). The two embeddings of the quadratic field imply `Tr(J)=0`. Thus `Tr(JF)=84b` and `Tr(F)/12=a`. Example: (F=3I+2J) gives `Tr(JF)=168`, while (3I) gives zero. Adding any scalar does not affect the test. For a toy averaging failure, conjugate coefficients ((a,b)) and ((a,-b)) sum to ((2a,0)); checking the ingredients alone would miss the cancellation.
+On the rank-12 transcendental space in [Hodge-001](https://github.com/christopher-kiser/hodge-conjecture-research/blob/main/STATUS.md), the candidate Hodge action is (F=aI+bJ), where (J^2=7I). Here `Tr` is the rational linear trace on the rank-12 space. It has dimension six over the quadratic field, so the two conjugate eigenvalues of `J` occur with equal multiplicity and `Tr(J)=0`. Thus `Tr(JF)=84b` and `Tr(F)/12=a`. Example: (F=3I+2J) gives `Tr(JF)=168`, while (3I) gives zero. Adding any scalar does not affect the test. For a toy averaging failure, conjugate coefficient pairs `(a,b)` and `(a,−b)` sum to `(2a,0)`; checking the ingredients alone would miss the cancellation.
 
 ## Apply to Hodge
 

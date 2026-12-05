@@ -60,7 +60,7 @@ In the direction space of $H$, take the kernel of all the rewritten clause-liter
 
 ## Where width stops helping
 
-Put one positive three-literal clause on each triple of $n$ variables. Every clause tree has a cut with at least one third of its leaves on either side. With ordinary literals, boundary rank counts the variables appearing on both sides. A variable exclusive to one side and a second variable exclusive to the other could appear together in a triple, which would be impossible to place on either side. Thus one side's variables all lie on the boundary. For boundary size $b$ this gives $\binom b3\ge \binom n3/3$, forcing $b=\Omega(n)$. Assigning all ones solves the instance immediately.
+Put one positive three-literal clause on each triple of $n$ variables. Every binary clause tree with at least two leaves has an edge cut with at least one third of its leaves on either side. With ordinary literals, boundary rank counts the variables appearing on both sides. A variable exclusive to one side and a second variable exclusive to the other could appear together in a triple, which would be impossible to place on either side. Thus one side's variables all lie on the boundary. For boundary size $b$ this gives $\binom b3\ge \binom n3/3$, forcing $b=\Omega(n)$. Assigning all ones solves the instance immediately.
 
 Even the signs can decide the answer at the same width. For $n\ge8$, on a fixed eight variables choose the forbidden pattern of each of their 56 triples to eliminate at least an eighth of the assignments still possible. Averaging over the eight patterns guarantees this choice. Since $256(7/8)^{56}<1$, no assignment survives. Fill the signs on other triples arbitrarily. The resulting negative instance and the positive one have exactly the same boundary spaces. A stronger general SAT algorithm would have to exploit clause values, alternative representations, or another feature when raw width grows. Finding the best tree alone cannot resolve this example.
 
@@ -70,7 +70,7 @@ The implementation uses exact integer Strassen multiplication with ordinary prod
 
 For example, the clause `[(1, 1), (6, 0)]` says that either the first bit is one or the next two bits have even parity. Pass a list of clauses to `solve` for the decision, or to `find_witness` for an assignment encoded as an integer. The latter returns `None` for an unsatisfiable formula. [Reference solver](../src/affine_sat_solver.py)
 
-From the repository root, run the following commands with Python 3.10 or later.
+From the P versus NP snapshot root, run the following commands with Python 3.10 or later.
 
 ```sh
 python3 src/affine_sat_solver.py
@@ -84,4 +84,4 @@ The built-in checks compare 690 small formulas with exhaustive search, exercise 
 - Dorn uses matrix multiplication to accelerate joins in graph branch decompositions. Bravyi, Fattal and Gottesman give a related three-party normal form for stabilizer states. [Dorn](https://doi.org/10.1007/11841036_27) · [Bravyi, Fattal and Gottesman](https://arxiv.org/abs/quant-ph/0504208)
 - Austrin, Kaski and Kubjas derive a related branchwidth exponent via tensor networks for counting graph homomorphisms. [Tensor Network Complexity of Multilinear Maps](https://www.theoryofcomputing.org/articles/v018a016/)
 - Shpilka gives an explicit matrix multiplication construction approaching exponent $9/4$. Its base size depends on the target slack in the exponent. [ECCC TR26-281](https://eccc.weizmann.ac.il/report/2026/281/)
-- A different structural parameter is the maximum, over subsets of clauses, of the clause count minus the rank of their literal normals. Codex and Wang give a randomized $O^*(2^k)$ algorithm in this deficiency $k$. Szeider gives a deterministic bound for ordinary CNF. [Codex and Wang](https://airaxiv.com/papers/view/2611.0031/) · [Szeider](https://eccc.weizmann.ac.il/report/2003/002/)
+- A different structural parameter is the maximum, over subsets of clauses, of the clause count minus the rank of their literal normals. Codex and Wang give a randomized $O^*(2^k)$ algorithm in this deficiency $k$. Szeider gives a deterministic bound for ordinary CNF. [Codex and Wang](https://airaxiv.com/papers/pdf/2611.0031/?v=1) · [Szeider](https://eccc.weizmann.ac.il/report/2003/002/)

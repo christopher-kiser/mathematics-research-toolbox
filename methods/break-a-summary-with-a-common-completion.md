@@ -5,8 +5,8 @@
 ## The move
 
 1. State the interface precisely: a partial input `P`, its summary `s(P)`, admissible continuations `C`, and the exact output required for `P+C`. Include every piece of state actually available to the algorithm.
-2. Find two partial inputs with `s(P) = s(Q)`. Use the **same** admissible completion (C) on both. If the required outputs differ, no exact rule using only that summary and the completion can work.
-3. Minimize the example, then repair the summary or abandon it. For a quantitative lower bound, build an entire family of pairwise distinguishable partial inputs. If there are (M), an exact fixed-width summary needs at least (lceillog_2 Mceil) bits. The distinguishing continuation can depend on the pair.
+2. Find two partial inputs with `s(P) = s(Q)`. Use the **same** admissible completion `C` on both. If the required outputs differ, no exact rule using only that summary and the completion can work.
+3. Minimize the example, then repair the summary or abandon it. If a family of `M` partial inputs is pairwise distinguishable by admissible common completions, a deterministic exact fixed-width summary using `b` bits must satisfy `2^b ≥ M`, so `b ≥ ceil(log₂ M)`. The distinguishing completion may depend on the pair. Include all metadata or side information available to the decoder in the interface; this argument alone says nothing about randomized summaries.
 
 ## Worked control
 

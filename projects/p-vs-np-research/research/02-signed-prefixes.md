@@ -8,7 +8,7 @@ The input is a conjunction of ordinary signed clauses of width at most three, wi
 
 Fix a variable order. At position $i$, keep precisely the assignments on the first $i$ variables that satisfy all clauses wholly inside that prefix. Start with the empty assignment, try both values of the next variable, and check newly completed clauses. Every full model survives exactly once. An empty final table certifies unsatisfiability. The implementation streams this search depth first and can stop at the first model.
 
-A set of variables is *shattered* by a family of assignments if every bit pattern on it occurs. A present triple forbids at least one pattern, so no shattered set contains that triple. On a complete instance the largest shattered set has size at most two. The Sauer–Shelah bound gives at most $1+i+\binom{i}{2}$ surviving assignments at level $i$. All-positive clauses attain this because a prefix can contain at most two zero bits. Anand, Lee, Mazzali and Sharma give this complete Boolean CSP algorithm in Theorem 1.2 and §5. [Primary paper](https://doi.org/10.4230/LIPIcs.APPROX/RANDOM.2025.5) · [Sauer](https://doi.org/10.1016/0097-3165(72)90019-2)
+A set of variables is *shattered* by a family of assignments if every bit pattern on it occurs. A present triple forbids at least one pattern, so no shattered set contains that triple. On a complete instance the largest shattered set has size at most two. The Sauer–Shelah bound gives at most $1+i+\binom{i}{2}$ surviving assignments at level $i$. All-positive clauses attain this because a prefix can contain at most two zero bits. Anand, Lee, Mazzali and Sharma give this complete Boolean CSP algorithm in Theorem 1.2 and §5. [Primary paper](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2025.5) · [Sauer](https://doi.org/10.1016/0097-3165(72)90019-2)
 
 ## Missing triples
 
@@ -42,7 +42,7 @@ There is also no universal small-core guarantee. On $t$ disjoint ternary clauses
 
 ## Reproduction
 
-Run the two scripts from the repository root with Python 3.10 or later. They require only the standard library.
+Run the two scripts from the P versus NP snapshot root with Python 3.10 or later. They require only the standard library.
 
 ~~~sh
 python3 src/prefix_sat.py
