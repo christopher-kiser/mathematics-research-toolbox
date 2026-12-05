@@ -16,11 +16,19 @@ A personal collection of reusable ways to work on major mathematical problems ac
 - [Project onto the one missing direction](methods/project-onto-the-missing-direction.md): Use an exact scalar test to distinguish a genuinely new contribution from a recombination of known ones.
 - [Prove both bounds on the same family](methods/prove-both-bounds-on-the-same-family.md): Turn evidence about individual examples into a family-wide proof obligation with explicit hypotheses and margins.
 
+- [Fit the certificate to its exact kernel](methods/fit-the-certificate-to-its-exact-kernel.md): Use a numerical solution to discover the equalities, then construct and check an exact certificate on that smaller space.
+- [Cancel local defects before using singular weights](methods/cancel-local-defects-before-weighting.md): Identify finitely many local terms that make a weighted error estimate fail, then correct or track them exactly.
+- [Move a sign test to an integrated tail](methods/move-sign-tests-to-an-integrated-tail.md): Preserve the weighted target exactly while replacing a failed pointwise sign condition with a weaker one.
+
 ## How to use this toolbox
 
 Before picking an approach, scan the methods for a mechanism that fits the precise obstacle. Start with a small case you can calculate and explain. Record what the case shows, what still needs proof at scale, and the fastest serious test that could rule the approach out.
 
 Add a method when it gives a reusable move. Give each entry a trigger, a workflow, proof obligations, a worked example, failure modes, and source links. Keep conjectures, toy examples, and verified results distinct.
+
+### Admission standard for future methods
+
+Keep a method only if it adds a distinct move, has a traceable primary source with a demonstrated result (or a reproducible result from our own work), and has a small exact control. Record what it assumes, when to stop, what it does not prove, and a plausible future use. Label preprints, unpublished project results, and hypothetical transfers separately. Do not add techniques on reputation, sample counts, or speculation alone.
 
 ## Research projects
 
