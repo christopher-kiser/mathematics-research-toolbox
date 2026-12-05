@@ -31,3 +31,9 @@ Construct two instances with opposite answers and try to make the proposed measu
 - A zero determinant makes the comparison vacuous.
 - Local savings do not add up to a uniform global bound.
 - The error, denominator, or completion cost can match or exceed the gain.
+
+## BSD control: a nonzero algebraic projection is not a nonzero limit
+
+[BSD-L010](https://github.com/christopher-kiser/birch-swinnerton-dyer-research/blob/main/lemmas/BSD-L010-modular-symbol-reconstruction.md) reconstructs Fourier coefficients and the complex second derivative from rational modular symbols, with explicit truncation and auxiliary-prime error bounds. [BSD-C005](https://github.com/christopher-kiser/birch-swinnerton-dyer-research/blob/main/counterexamples/BSD-C005-modular-symbol-lattice-gap.md) proves that nonzero finite cyclotomic projections may converge to zero: on 389a1, the projection at n=8 is nonzero for every sufficiently large prime modulus, but its limit is a_8/8=0. This follows from the prime cyclotomic polynomial and the exact coefficient recurrence, not numerical zero detection. The algebraic norm lower bound loses with growing cyclotomic degree, and does not defeat the reconstruction error.
+
+**Reusable test:** when passing from nonzero algebraic certificates to a real or complex limit, calculate the lower bound in the actual embedding and normalization, including growing degrees, all conjugate sizes, periods and denominators. Compare it to the approximation error before passing to the limit. Nonzero norm alone is not a quantitative margin. If arithmetic rank data live in a finite group-ring augmentation filtration, check whether the filtration survives changing scalars: over Q or R all positive augmentation powers coincide for a finite group. These are failures of specific inference rules, not impossibility theorems for every arithmetic-to-analytic bridge. External mathematical review pending; no novelty claim.
