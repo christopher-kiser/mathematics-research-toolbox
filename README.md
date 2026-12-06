@@ -26,6 +26,8 @@ A personal collection of reusable ways to work on major mathematical problems ac
 
 ## How to use this toolbox
 
+**Start here for AI-assisted research:** Read and apply [the research standard in `AGENTS.md`](AGENTS.md) before choosing or continuing a branch. If you use the toolbox from a chat or another repo, load that file explicitly alongside the relevant method. Name the live proof obligation, what the next action can prove, and what would make you stop.
+
 Before picking an approach, scan the methods for a mechanism that fits the precise obstacle. Start with a small case you can calculate and explain. Record what the case shows, what still needs proof at scale, and the fastest serious test that could rule the approach out.
 
 Add a method when it gives a reusable move. Give each entry a trigger, a workflow, proof obligations, a worked example, failure modes, and source links. Keep conjectures, toy examples, and verified results distinct.
