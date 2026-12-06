@@ -5,6 +5,7 @@ A personal collection of reusable ways to work on major mathematical problems ac
 ## Methods
 
 - [Measure the same object two ways](methods/measure-the-same-object-two-ways.md): Encode a hard estimate in a mathematical object, bound the object independently, and check whether the gain survives normalization and losses.
+- [Exchange two steps and track the defect](methods/exchange-two-steps-and-track-the-defect.md): Compare whole constructions by changing their order one certified square at a time, with an exact correction at each swap.
 - [Budget each repetition](methods/budget-each-repetition.md): Track marginal gain and accumulating cost before choosing how far to repeat a construction.
 - [Choose the auxiliary parameter after fixing the target](methods/choose-the-auxiliary-after-the-target.md): Find one choice that jointly avoids interference, then apply the bound with that choice fixed.
 - [Change the local witness, not the global object](methods/change-the-local-witness-not-the-global-object.md): Let the witness vary by place, but account for the exact correction back to one object before applying a global identity.
