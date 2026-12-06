@@ -19,6 +19,7 @@ A personal collection of reusable ways to work on major mathematical problems ac
 - [Fit the certificate to its exact kernel](methods/fit-the-certificate-to-its-exact-kernel.md): Use a numerical solution to discover the equalities, then construct and check an exact certificate on that smaller space.
 - [Cancel local defects before using singular weights](methods/cancel-local-defects-before-weighting.md): Identify finitely many local terms that make a weighted error estimate fail, then correct or track them exactly.
 - [Move a sign test to an integrated tail](methods/move-sign-tests-to-an-integrated-tail.md): Preserve the weighted target exactly while replacing a failed pointwise sign condition with a weaker one.
+- [Combine an index bound with prime exclusions](methods/combine-an-index-bound-with-prime-exclusions.md): Certify generation by bounding a lattice index and ruling out its remaining prime divisors.
 
 [Audit and reproduction notes](audits/2026-12-05-toolbox-audit.md)
 
