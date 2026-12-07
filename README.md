@@ -28,6 +28,8 @@ A personal collection of reusable ways to work on major mathematical problems ac
 - [Test residual symmetry before enumerating lattices](methods/test-residual-symmetry-before-enumerating-lattices.md): Reduce the actual symmetry action modulo a prime to decide whether changing the lattice can repair an embedding obstruction.
 - [Change the test function before bounding the signed side](methods/change-the-test-function-before-bounding-the-signed-side.md): Re-derive an explicit-formula certificate with different zero weights, pricing the increased prime cutoff and keeping conditional rank bounds separate from a uniform proof.
 
+- [Embed the target in an admissible host](methods/embed-the-target-in-an-admissible-host.md): Enlarge the setting to meet the proof's hypotheses, then check the exact implication back to the original target.
+
 [Audit and reproduction notes](audits/2026-12-05-toolbox-audit.md)
 
 ## How to use this toolbox
