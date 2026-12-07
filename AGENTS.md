@@ -8,6 +8,7 @@ Apply this standard whenever directing, continuing, reviewing, or reporting a re
 2. **Name the bridge.** Say what the next action could prove that is not already known, and exactly how that conclusion would advance the open statement. If the missing implication cannot be stated, treat the activity as exploration or standalone work, not as progress on the active target.
 3. **Choose one bounded, decisive check.** Prefer an exact witness, counterexample, or lemma to additional examples. Record in advance what counts as passing, what would kill the route, and what limit ends an inconclusive pass. Cite the primary statement and check its assumptions before transferring it to another project.
 4. **Keep tracks separate.** Maintain distinct statuses for movement on the active proof obligation, a publishable side result, and a rejected or parked route. Do not count a valid side result twice.
+5. **Prove coverage before accumulating cases.** If a claim ranges over all indices or parameters, check whether you can label the infinite part uniformly, account for the boundary, and independently count the finite part. If a link is missing, name it before adding more examples. See [Count the interior, label the exterior](methods/count-the-interior-label-the-exterior.md).
 
 Use this checkpoint format in existing research notes, rather than creating a new log for every minor check:
 

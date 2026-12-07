@@ -4,6 +4,8 @@ A personal collection of reusable ways to work on major mathematical problems ac
 
 ## Methods
 
+- [Count the interior, label the exterior](methods/count-the-interior-label-the-exterior.md): Replace open-ended tracking with uniform labels, an independently verified total, and an explicit boundary check.
+
 - [Measure the same object two ways](methods/measure-the-same-object-two-ways.md): Encode a hard estimate in a mathematical object, bound the object independently, and check whether the gain survives normalization and losses.
 - [Exchange two steps and track the defect](methods/exchange-two-steps-and-track-the-defect.md): Compare whole constructions by changing their order one certified square at a time, with an exact correction at each swap.
 - [Budget each repetition](methods/budget-each-repetition.md): Track marginal gain and accumulating cost before choosing how far to repeat a construction.
