@@ -25,13 +25,16 @@ A personal collection of reusable ways to work on major mathematical problems ac
 - [Combine an index bound with prime exclusions](methods/combine-an-index-bound-with-prime-exclusions.md): Certify generation by bounding a lattice index and ruling out its remaining prime divisors.
 - [Certify every touched constraint before eliminating a solved component](methods/certify-every-touched-constraint.md): Recover a tractable hidden subproblem, prove its assignment satisfies every original constraint it touches (an autarky), and solve only the untouched residual; distinguishes known autarky theory from the P-versus-NP repository's unreviewed hidden-graph decoder.
 
+- [Test residual symmetry before enumerating lattices](methods/test-residual-symmetry-before-enumerating-lattices.md): Reduce the actual symmetry action modulo a prime to decide whether changing the lattice can repair an embedding obstruction.
+- [Change the test function before bounding the signed side](methods/change-the-test-function-before-bounding-the-signed-side.md): Re-derive an explicit-formula certificate with different zero weights, pricing the increased prime cutoff and keeping conditional rank bounds separate from a uniform proof.
+
 [Audit and reproduction notes](audits/2026-12-05-toolbox-audit.md)
 
 ## How to use this toolbox
 
 **Start here for AI-assisted research:** Read and apply [the research standard in `AGENTS.md`](AGENTS.md) before choosing or continuing a branch. If you use the toolbox from a chat or another repo, load that file explicitly alongside the relevant method. Name the live proof obligation, what the next action can prove, and what would make you stop.
 
-Before picking an approach, scan the methods for a mechanism that fits the precise obstacle. Start with a small case you can calculate and explain. Record what the case shows, what still needs proof at scale, and the fastest serious test that could rule the approach out.
+Before picking an approach, scan the methods for a mechanism that fits the precise obstacle. Treat a method from another project as a diagnostic until the target's hypotheses and a proof of the transfer are in hand. Start with a small case you can calculate and explain. Record what the case shows, what still needs proof at scale, and the fastest serious test that could rule the approach out.
 
 Add a method when it gives a reusable move. Give each entry a trigger, a workflow, proof obligations, a worked example, failure modes, and source links. Keep conjectures, toy examples, and verified results distinct.
 

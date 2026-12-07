@@ -10,12 +10,15 @@ Apply this standard whenever directing, continuing, reviewing, or reporting a re
 4. **Keep tracks separate.** Maintain distinct statuses for movement on the active proof obligation, a publishable side result, and a rejected or parked route. Do not count a valid side result twice.
 5. **Prove coverage before accumulating cases.** If a claim ranges over all indices or parameters, check whether you can label the infinite part uniformly, account for the boundary, and independently count the finite part. If a link is missing, name it before adding more examples. See [Count the interior, label the exterior](methods/count-the-interior-label-the-exterior.md).
 
+6. **Distinguish importing a question from importing a proof.** Call a transfer **established at target scope** only after naming the actual target object and conclusion, proving the mapping or exact comparison, and checking its hypotheses, quantifiers, and cost or error bound at that scope. A proved toy example or theorem in the source domain is not a proved transfer. Use **conditional** if the target implication is valid but a named hypothesis remains open; use **diagnostic only** if the imported move merely suggests a test. If the method changes the quantity, prove that the new quantity implies the original conclusion; never assume preservation.
+
 Use this checkpoint format in existing research notes, rather than creating a new log for every minor check:
 
 ```text
 Active target and scope:
 Unproved statement:
 Next action and why it bears on that statement:
+If importing a method: target bridge and status (established | conditional | diagnostic only):
 Pass / fail / stop conditions:
 Result: proved at stated scope | conditional | experimental | falsified | inconclusive
 Decision: continue | park | standalone | close
