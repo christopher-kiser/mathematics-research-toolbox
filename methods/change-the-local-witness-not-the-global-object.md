@@ -19,6 +19,20 @@ Fix $D=12$. At 2 use $D=8(3/2)$, yielding $v_2(D)=3-1=2$. At 3 use $D=9(4/3)$, y
 
 The pinned Lean theorem [`covolume_add_index_nonneg`](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Lattices/TwistedLattice.lean#L408-L469) shows the change from a varying family to a constant one. In its integrality step the same chosen twist must work at the embedding and its conjugate; the index cost carries a factor of two. The compact argument inspected here does not independently rederive the denominator and volume bounds used to choose the twists or replay the full Lean proof.
 
+## Price the missing directions before completing a basis
+
+**Trigger:** A comparison holds for whole-space volume, but the family with useful bounds spans only a subspace. A small codimension alone does not make completion cheap.
+
+Write $G(V)$ for the Gram determinant of a list $V$. Complete the given independent vectors $Y$ to a basis $B=(Y,Z)$ of the domain by adding $q$ vectors. For an injective complex linear map $T$, in orthonormal domain coordinates, $G(TB)=|\det B|^2\det(T^*T)$. Comparing two maps on the **same full basis** cancels the basis factor. On $Y$ alone the ratio only compares the restrictions to its span.
+
+To recover a bound from the original list, let $P$ project orthogonally onto the span of $TY$. Gram elimination gives $G(TB)=G(TY)G((I-P)TZ)\le G(TY)\prod_j\|Tz_j\|^2$. If every added squared norm is at most $e^L$, completion costs at most $qL$ in the logarithmic upper bound. Prove the estimate in every required embedding. Projection may improve a real or complex bound without preserving integrality. Charge clearing denominators separately: scaling all $q$ added vectors by $\gamma\ne0$ contributes $|\gamma|^{2q}$ to the Gram determinant, and the inverse factor must be accounted for when undoing the scaling.
+
+**Exact control.** In $\mathbb R^2$, compare $T=\operatorname{diag}(2,1)$ to $I$ on $Y=(e_2)$. The ratio is $1$. Append $z=3e_1+4e_2$. The full Gram matrices for $I$ and $T$ have diagonals $(1,25)$ and $(1,52)$, with off-diagonal entry $4$ in both. Their determinants are $9$ and $36$; the whole-space ratio is $4$. On the $T$ side the bound is $36\le52$, and projecting away $4e_2$ recovers the exact factor $36$. Replacing $3$ by $0$ breaks the basis condition and gives zero determinants.
+
+**Source and limits.** [Rubinstein §§8 and 14(1)–(2)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf#page=40) explains why the nearly spanning short family must be completed. The pinned [Lean theorem and proof](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Lattices/TwistedLattice.lean#L467-L509) separates $q(b_{\rm short}+b_{\rm denom})$ from the original index cost $2\delta$ and the whole-space volume budget $b_{\rm volume}$. The exact control illustrates the linear algebra; it does not prove the source's arithmetic existence or height estimates.
+
+**Stop:** If no complement satisfies both budgets, or the cost consumes the margin, the whole-space identity cannot yield the desired bound by this route. When comparing operators on a nearly spanned cohomology space, use this to locate the unpaid cost, not to infer that a linear complement is an algebraic cycle.
+
 ## Failure tests
 
 - The bridge holds on the full space but fails on the uncompleted subspace.
