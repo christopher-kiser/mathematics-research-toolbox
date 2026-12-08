@@ -30,6 +30,8 @@ A personal collection of reusable ways to work on major mathematical problems ac
 
 - [Embed the target in an admissible host](methods/embed-the-target-in-an-admissible-host.md): Enlarge the setting to meet the proof's hypotheses, then check the exact implication back to the original target.
 
+- [Isolate a failed proof check](methods/isolate-a-failed-proof-check.md): Change one test variable, freeze what was proved, and challenge the evidence handoff before rerunning.
+
 [Audit and reproduction notes](audits/2026-12-05-toolbox-audit.md)
 
 ## How to use this toolbox

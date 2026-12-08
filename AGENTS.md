@@ -12,6 +12,16 @@ Apply this standard whenever directing, continuing, reviewing, or reporting a re
 
 6. **Distinguish importing a question from importing a proof.** Call a transfer **established at target scope** only after naming the actual target object and conclusion, proving the mapping or exact comparison, and checking its hypotheses, quantifiers, and cost or error bound at that scope. A proved toy example or theorem in the source domain is not a proved transfer. Use **conditional** if the target implication is valid but a named hypothesis remains open; use **diagnostic only** if the imported move merely suggests a test. If the method changes the quantity, prove that the new quantity implies the original conclusion; never assume preservation.
 
+### Questions to ask before expanding work
+
+Apply these whenever the respective trigger is present. Answer them in the existing checkpoint, not in a separate routine report. Do not wait for the user to ask.
+
+- **After a failed check:** What exactly failed: the claim, the test, or its inputs? What is the smallest one-variable experiment that can distinguish them while keeping the acceptance rule fixed?
+- **Before extending a partial result:** What theorem can we state and preserve now? Write its exact scope and evidence before carrying it into the next regime.
+- **Before rerunning or reporting verification:** Which parts were generated, replayed, and bound to the intended proof inputs? Can one verified existing artifact and one deliberate mismatch test the weakest link? Reserve broader reruns for obligations a bounded check cannot settle.
+
+See [Isolate a failed proof check](methods/isolate-a-failed-proof-check.md).
+
 Use this checkpoint format in existing research notes, rather than creating a new log for every minor check:
 
 ```text
