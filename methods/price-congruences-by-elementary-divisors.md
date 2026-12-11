@@ -23,6 +23,25 @@ At p=5 require x, 2x, and 5y all to be divisible by 25. The second row adds noth
 
 **Source and limit:** [Rubinstein, §12, (12.12)–(12.14)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf#page=38) prices killing a paired term at either end; the resulting positive part is a *pair* estimate. The outline explicitly leaves simultaneous repairs, rank shifts, and local corrections to the local estimate. The cover model above is an adaptation for a simpler menu, not a claim that the RH proof uses vertex cover or that the individual minima can always be added. A future use is pricing several congruence repairs that overlap in a lattice calculation. Stop if no fixed block repair serves all its assigned terms or if the joint index, rank, or normalization losses erase the gain.
 
+## Benchmark a bilinear repair against its unrestricted minimum
+
+**Use when:** You can restrict either side of a coupling, and want to tell whether a costly repair is inherent or only reflects the allowed changes.
+
+Let $X,Y$ be finite abelian groups and $B:X\times Y\to\mathbb Q/\mathbb Z$ one biadditive form. Write $A(x)=B(x,-)$, $K=\ker A$, and $\operatorname{Ann}(V)$ for the characters of $Y$ that vanish on $V$. For subgroups $U\le X,V\le Y$ with $B(U,V)=0$, the exact overhead is
+
+$
+\frac{[X:U][Y:V]}{|\operatorname{im}A|}
+=[K:K\cap U]\,[\operatorname{Ann}(V):A(U)].
+$
+
+Indeed, $[X:U]=[A(X):A(U)]\,[K:K\cap U]$ by counting fibers; $[Y:V]=|\operatorname{Ann}(V)|$ by finite abelian duality, and $A(U)\subseteq\operatorname{Ann}(V)$. Thus the minimum product is $|\operatorname{im}A|$, attained by $U=K,V=Y$. Equality holds exactly when $K\subseteq U$ and $A(U)=\operatorname{Ann}(V)$. Over $\mathbb Z/p^k\mathbb Z$, compute the image size by the Smith rule above.
+
+**Exact control:** Modulo 25, take $B(x,y)=(x_1+x_2)(y_1+y_2)+5x_2y_2$. Its integer matrix has determinant 5 and a unit entry, so the Smith entries are 1 and 5, giving minimum index product 125. A repair that uses both sides sets $x_1+x_2=0\pmod{25}$ and $y_2=0\pmod 5$, with indices 25 and 5. Both terms then vanish. A menu that can only set whole original coordinates to zero mod 25 instead costs at least 625: with any free coordinate on each side, the corresponding matrix entry is nonzero, so one side must be entirely zero. Exact enumeration checked 125 adjoint outputs, all 3,125 pairs for the mixed repair, and all 16 coordinate-only subgroup pairs.
+
+**Transfer check and stop rule:** This is an exact benchmark only for a single total form, arbitrary subgroup restrictions, and index-product cost. For a repair on a lattice, verify the finite quotient and lift the chosen restrictions, preserving the target, rank requirements, and normalization. If separate terms must vanish or mixing is forbidden, the result can still bound the index from below, but need not be attained. If the price is weighted rather than an index, prove a comparison before using the benchmark. A gap between admissible and unrestricted index costs is a reason to examine the allowed repairs, not to relax the hypotheses silently.
+
+**Source and scope:** [Rubinstein, §12, (12.12)–(12.14)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf#page=42) motivates comparing where to pay for removing a coupling. The benchmark above is a separate deduction using [finite abelian character duality](https://abel.math.harvard.edu/~elkies/M250.04/p4.pdf#page=1). It is not claimed to model the Frobenius-twisted simultaneous constraints in the RH argument or to prove an estimate for another project.
+
 ## Worked source in the shortened RH argument
 
 [Rubinstein’s outline, §12, around (12.12)–(12.14)](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf) explains how a group sharing a single coupling direction can be made divisible by p at a determinant cost of one power of p: clear the dependent components modulo p first, then scale the pivot row. It separately describes the repair at marked exceptional primes using Hecke operators with small elementary divisors. The pinned Lean declaration [IsMarked.isOntoUpToColength_scaledHeckeOperator](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/Divisibility/MarkOperator.lean#L340-L368) states a quantitative bound on the image deficit modulo a prime power. The toy Smith-normal-form argument illustrates how to price a restriction; it does not prove the Hecke estimate, simultaneous repairs, or the full RH result. Source statements were inspected, not independently replayed here.
